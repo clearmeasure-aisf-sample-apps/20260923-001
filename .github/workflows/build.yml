@@ -145,6 +145,11 @@ jobs:
           unzip -qo /tmp/crap4dotnet.nupkg -d "$HOME/.dotnet/tools/.crap4dotnet-0.1.1"
           { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.crap4dotnet-0.1.1/tools/net8.0/any/dotnet-crap.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-crap"
           chmod +x "$HOME/.dotnet/tools/dotnet-crap"
+          mkdir -p "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          curl -fsSL https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg -o /tmp/dotnet-octo.nupkg
+          unzip -qo /tmp/dotnet-octo.nupkg -d "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.dotnet-octo-9.1.7/tools/net6.0/any/dotnet-octo.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-octo"
+          chmod +x "$HOME/.dotnet/tools/dotnet-octo"
 
       - name: Run CI Build
         shell: pwsh
@@ -298,6 +303,11 @@ jobs:
           unzip -qo /tmp/crap4dotnet.nupkg -d "$HOME/.dotnet/tools/.crap4dotnet-0.1.1"
           { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.crap4dotnet-0.1.1/tools/net8.0/any/dotnet-crap.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-crap"
           chmod +x "$HOME/.dotnet/tools/dotnet-crap"
+          mkdir -p "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          curl -fsSL https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg -o /tmp/dotnet-octo.nupkg
+          unzip -qo /tmp/dotnet-octo.nupkg -d "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.dotnet-octo-9.1.7/tools/net6.0/any/dotnet-octo.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-octo"
+          chmod +x "$HOME/.dotnet/tools/dotnet-octo"
 
       - name: Set Version
         run: |
@@ -318,6 +328,11 @@ jobs:
           unzip -qo /tmp/crap4dotnet.nupkg -d "$HOME/.dotnet/tools/.crap4dotnet-0.1.1"
           { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.crap4dotnet-0.1.1/tools/net8.0/any/dotnet-crap.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-crap"
           chmod +x "$HOME/.dotnet/tools/dotnet-crap"
+          mkdir -p "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          curl -fsSL https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg -o /tmp/dotnet-octo.nupkg
+          unzip -qo /tmp/dotnet-octo.nupkg -d "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.dotnet-octo-9.1.7/tools/net6.0/any/dotnet-octo.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-octo"
+          chmod +x "$HOME/.dotnet/tools/dotnet-octo"
 
       - name: Run Private Build (SQLite)
         shell: pwsh
@@ -389,6 +404,11 @@ jobs:
           unzip -qo /tmp/crap4dotnet.nupkg -d "$HOME/.dotnet/tools/.crap4dotnet-0.1.1"
           { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.crap4dotnet-0.1.1/tools/net8.0/any/dotnet-crap.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-crap"
           chmod +x "$HOME/.dotnet/tools/dotnet-crap"
+          mkdir -p "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          curl -fsSL https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg -o /tmp/dotnet-octo.nupkg
+          unzip -qo /tmp/dotnet-octo.nupkg -d "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.dotnet-octo-9.1.7/tools/net6.0/any/dotnet-octo.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-octo"
+          chmod +x "$HOME/.dotnet/tools/dotnet-octo"
 
       - name: Set Version
         run: |
@@ -409,6 +429,11 @@ jobs:
           unzip -qo /tmp/crap4dotnet.nupkg -d "$HOME/.dotnet/tools/.crap4dotnet-0.1.1"
           { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.crap4dotnet-0.1.1/tools/net8.0/any/dotnet-crap.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-crap"
           chmod +x "$HOME/.dotnet/tools/dotnet-crap"
+          mkdir -p "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          curl -fsSL https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg -o /tmp/dotnet-octo.nupkg
+          unzip -qo /tmp/dotnet-octo.nupkg -d "$HOME/.dotnet/tools/.dotnet-octo-9.1.7"
+          { echo '#!/usr/bin/env bash'; echo 'exec env DOTNET_ROLL_FORWARD=LatestMajor dotnet "$HOME/.dotnet/tools/.dotnet-octo-9.1.7/tools/net6.0/any/dotnet-octo.dll" "$@"'; } > "$HOME/.dotnet/tools/dotnet-octo"
+          chmod +x "$HOME/.dotnet/tools/dotnet-octo"
 
       - name: Run Private Build (ARM SQLite)
         shell: pwsh
@@ -868,7 +893,11 @@ jobs:
             exit 0
           }
 
-          dotnet tool install --global Octopus.DotNet.Cli 2>&1 | Out-Null
+          $octoDir = Join-Path $HOME ".dotnet/tools/.dotnet-octo-9.1.7"
+          New-Item -ItemType Directory -Force -Path $octoDir | Out-Null
+          Invoke-WebRequest -Uri "https://api.nuget.org/v3-flatcontainer/octopus.dotnet.cli/9.1.7/octopus.dotnet.cli.9.1.7.nupkg" -OutFile "/tmp/dotnet-octo.nupkg"
+          Expand-Archive -Path "/tmp/dotnet-octo.nupkg" -DestinationPath $octoDir -Force
+          $env:DOTNET_ROLL_FORWARD = "LatestMajor"
           $dotnetToolsPath = [System.IO.Path]::Combine(
             [System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::UserProfile),
             ".dotnet", "tools")
@@ -890,7 +919,7 @@ jobs:
               $pushArgs += "--space"
               $pushArgs += $env:OCTOPUS_SPACE
             }
-            & dotnet-octo $pushArgs
+            & dotnet (Join-Path $octoDir "tools/net6.0/any/dotnet-octo.dll") @pushArgs
             if ($LASTEXITCODE -ne 0) { $failed++ }
           }
           if ($failed -gt 0) {
