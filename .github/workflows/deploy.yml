@@ -39,7 +39,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_run' &&
       github.event.workflow_run.conclusion == 'success'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       actions: read
     outputs:
@@ -86,7 +86,7 @@ jobs:
       # can be cancelled. Master/main deploys are never cancelled -- they queue instead.
       group: deploy-to-tdd-serialized
       cancel-in-progress: ${{ github.event.workflow_run.head_branch != 'master' && github.event.workflow_run.head_branch != 'main' }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
       statuses: write
@@ -431,7 +431,7 @@ jobs:
       # A newer version waiting for UAT approval will cancel any previous pending run.
       group: deploy-to-uat-serialized
       cancel-in-progress: true
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: UAT
     # Note: The UAT environment protection rule should allow any person to approve deployments.
@@ -495,7 +495,7 @@ jobs:
     concurrency:
       group: deploy-to-prod
       cancel-in-progress: false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: Prod
 
